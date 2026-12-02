@@ -287,8 +287,7 @@ if (cartTrigger && cartDrawer && cartBackdrop && cartItems && cartEmpty && cartT
   const CART_KEY = 'chewiekids-cart-v1';
   const PRODUCT_IMAGE_MAP = {
     '入门之选 · 初体验配套': 'Package1.png',
-    '多宝配套 · 3套': 'Package2.png',
-    '超值配套 · 5套': 'Package3.png'
+    '多宝配套 · 3套': 'Dec package/Chewie Kids Gummy Bundle Promotion.png'
   };
   let cart = [];
 

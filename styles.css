@@ -504,6 +504,12 @@ h2 {
   width: min(1400px, 97vw);
 }
 
+#packages .card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 500px));
+  justify-content: center;
+  gap: clamp(1.6rem, 3vw, 2.8rem);
+}
+
 .package-card {
   position: relative;
   background: #fff;
